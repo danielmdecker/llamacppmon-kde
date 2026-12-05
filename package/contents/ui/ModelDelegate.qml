@@ -49,6 +49,8 @@ Item {
             PlasmaComponents.Label {
                 Layout.fillWidth: true
                 text: delegate.name
+                // Names can come from any process's argv; never render them as rich text.
+                textFormat: Text.PlainText
                 elide: Text.ElideRight
                 font.weight: Font.Bold
             }
